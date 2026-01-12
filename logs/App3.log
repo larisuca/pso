@@ -118,3 +118,46 @@
 [2025-10-24 15:03:15] [App3] [ERROR]: Sensor value out of range
 [2025-10-24 15:03:17] [App3] [WARN]: API request timeout
 [2025-10-24 15:03:21] [App3] [WARN]: Unauthorized access attempt
+<<<<<<< HEAD
+=======
+[2025-11-21 12:23:02] [App3] [INFO]: API request timeout
+[2025-11-21 12:23:03] [App3] [WARN]: Disk space low
+[2025-11-21 12:23:06] [App3] [INFO]: Memory usage high
+[2025-11-21 12:23:08] [App3] [ERROR]: Memory usage high
+[2025-11-21 12:23:09] [App3] [WARN]: Unauthorized access attempt
+[2025-11-21 12:23:10] [App3] [ERROR]: API request timeout
+[2025-11-21 12:23:11] [App3] [INFO]: API request timeout
+[2025-11-21 12:23:13] [App3] [INFO]: Sensor value out of range
+[2025-11-21 12:23:16] [App3] [WARN]: API request timeout
+[2025-11-21 12:23:18] [App3] [ERROR]: Memory usage high
+[2025-11-21 12:23:21] [App3] [INFO]: Sensor value out of range
+[2025-11-21 12:23:23] [App3] [WARN]: Sensor value out of range
+[2025-11-21 12:23:24] [App3] [ERROR]: Memory usage high
+[2025-11-21 12:23:26] [App3] [WARN]: Memory usage high
+[2025-11-21 12:23:28] [App3] [WARN]: Unauthorized access attempt
+[2025-11-21 12:23:31] [App3] [WARN]: API request timeout
+[2025-11-21 12:23:33] [App3] [ERROR]: Sensor value out of range
+[2025-11-21 12:23:35] [App3] [WARN]: Unauthorized access attempt
+[2025-11-21 12:23:37] [App3] [INFO]: Sensor value out of range
+[2025-11-21 12:23:39] [App3] [ERROR]: Memory usage high
+[2026-01-08 16:04:57] [App3] [ERROR]: Unauthorized access attempt
+[2026-01-08 16:05:00] [App3] [WARN]: API request timeout
+[2026-01-08 16:05:01] [App3] [INFO]: Memory usage high
+[2026-01-08 16:05:03] [App3] [ERROR]: API request timeout
+[2026-01-08 16:05:05] [App3] [WARN]: Unauthorized access attempt
+[2026-01-08 16:05:08] [App3] [INFO]: Disk space low
+[2026-01-08 16:05:10] [App3] [ERROR]: API request timeout
+[2026-01-08 16:05:12] [App3] [ERROR]: Unauthorized access attempt
+[2026-01-08 16:05:13] [App3] [ERROR]: Disk space low
+[2026-01-08 16:05:15] [App3] [INFO]: Unauthorized access attempt
+[2026-01-08 16:05:18] [App3] [INFO]: Sensor value out of range
+[2026-01-08 16:05:21] [App3] [INFO]: Disk space low
+[2026-01-08 16:05:23] [App3] [INFO]: Unauthorized access attempt
+[2026-01-08 16:05:26] [App3] [WARN]: Unauthorized access attempt
+[2026-01-08 16:05:28] [App3] [INFO]: Sensor value out of range
+[2026-01-08 16:05:30] [App3] [ERROR]: Disk space low
+[2026-01-08 16:05:31] [App3] [INFO]: API request timeout
+[2026-01-08 16:05:34] [App3] [ERROR]: Unauthorized access attempt
+[2026-01-08 16:05:37] [App3] [ERROR]: Sensor value out of range
+[2026-01-08 16:05:39] [App3] [ERROR]: Memory usage high
+>>>>>>> e8f4ef6 (Mesajul tău despre modificări)
