@@ -6,8 +6,8 @@
 #include <time.h>
 #include <sys/stat.h>
 
-#define PORT 9000
-#define SERVER_IP "172.20.10.2"   // <<-- pune IP-ul serverului tău
+#define PORT 9001
+#define SERVER_IP "172.20.10.4"   // <<-- pune IP-ul serverului tău
 #define MAX_LOG_SIZE 256
 #define MAX_MESSAGES 20              // <-- trimite doar 20 de loguri
 
